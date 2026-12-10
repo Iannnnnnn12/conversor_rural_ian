@@ -2,7 +2,9 @@
     "name": "Conversor_Rural_Ian",
     "description": "",
     "dependencies": {
-        "device": "*"
+        "device": "*",
+        "arcade-character-animations": "github:microsoft/arcade-character-animations#v0.1.0",
+        "arcade-mini-menu": "github:riknoll/arcade-mini-menu#v0.1.0"
     },
     "files": [
         "main.blocks",
